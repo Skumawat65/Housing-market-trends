@@ -1,10 +1,10 @@
-# Housing Market Trends - King County, USA
+# Housing Market Trends - King Country, USA
 
 ## Project Overview
-This project analyzes house sales in King County, USA (which includes Seattle) to understand how prices change over time and which factors affect them.
+This project analyzes house sales in King Country, USA (which includes Seattle) to understand how prices change over time and which factors affect them.
 
 ## Dataset
-- **Source:** House Sales in King County, USA (Kaggle)
+- **Source:** House Sales in King Country, USA (Kaggle)
 - **Period:** May 2014 - May 2015
 - **Size:** 21,613 records (21,612 after cleaning)
 - **Main columns:** price, date, bedrooms, bathrooms, sqft_living, sqft_lot, floors, waterfront, view, condition, grade, yr_built, zipcode
